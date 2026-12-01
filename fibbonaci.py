@@ -10,5 +10,5 @@ while repititionamount<=fibnumber:
     c = a+b 
     a=b
     b=c
-    repititionamount+1
+    repititionamount = repititionamount+1
 print(c)
